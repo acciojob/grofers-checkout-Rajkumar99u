@@ -4,8 +4,28 @@ document.body.appendChild(getSumBtn);
 
 const getSum = () => {
 //Add your code here
-  
+	let items = document.querySelectorAll(".price")
+	let sum = 0
+	for(let i=0;i<items.length;i++)
+	{
+		sum += Number(items[i].textcontent)
+	}
+	let table = document.querySelector("table")
+	let row = document.createElement("tr")
+	let cell = document.createElement("td")
+	
+	cell.textcontent = "Total Rs."+ sum
+
+	row.appendChild(cell)
+
+	table.appendChild(row)
+
 };
 
 getSumBtn.addEventListener("click", getSum);
+
+  
+
+
+
 
