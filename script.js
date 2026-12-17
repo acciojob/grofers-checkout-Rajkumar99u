@@ -4,7 +4,7 @@ document.body.appendChild(getSumBtn);
 
 const getSum = () => {
 //Add your code here
-	let items = document.querySelectorAll(".price")
+	let items = document.querySelectorAll(".prices")
 	let sum = 0
 	for(let i=0;i<items.length;i++)
 	{
